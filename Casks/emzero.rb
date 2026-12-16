@@ -1,9 +1,9 @@
 cask "emzero" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.6.1"
-  sha256 arm:   "1dd16e3d78e2445963a4c057abfe22ce5af1c9e606badfbf19867fae6303c2da",
-         intel: "0951aef380d1446eaec99a1abac70092bca74df8f55db11479b298b1bc5ffda7"
+  version "1.6.2"
+  sha256 arm:   "e11b92f8055d2d2b8117da7d3f0e15bd5d313fd02b8305aceddb54299fffe485",
+         intel: "092e6f58bedb1bda8d37f1a41ca453ec90ef7d7dbc410b10a338042d55eaa4f0"
 
   url "https://github.com/nick-friedrich/emzero/releases/download/v#{version}/Emzero-darwin-#{arch}-#{version}.zip"
   name "Emzero"
